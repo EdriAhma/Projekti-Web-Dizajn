@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kafshët</title>
+  <style>
+    :root {
+      --green: #7cb28f;
+      --green-dark: #5f9a75;
+      --text: #2b2d42;
+      --bg: #e8f3ec;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    nav {
+      background: var(--green);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 40px;
+    }
+
+    .logo {
+      color: #fff;
+      font-size: 24px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .menu {
+      display: flex;
+      gap: 30px;
+    }
+
+    .menu a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 17px;
+      padding-bottom: 3px;
+    }
+
+    .menu a:hover,
+    .menu a.active {
+      border-bottom: 2px solid #fff;
+    }
+
+    .btn-dil {
+      color: #fff;
+      text-decoration: none;
+      border: 1px solid #fff;
+      padding: 8px 16px;
+      border-radius: 6px;
+    }
+
+    .btn-dil:hover {
+      background: #fff;
+      color: var(--green-dark);
+    }
+
+    .header {
+      text-align: center;
+      padding: 40px 20px 10px;
+    }
+
+    .header h1 {
+      margin: 0 0 8px;
+      font-size: 36px;
+    }
+
+    .header p {
+      margin: 0;
+      color: #555;
+      font-size: 17px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a class="logo" href="home.html">🐾 Adopto një shok</a>
+    <div class="menu">
+      <a href="home.html">Ballina</a>
+      <a href="kafshet.html" class="active">Kafshët</a>
+      <a href="shto-kafshe.html">Shto kafshë</a>
+      <a href="kontakt.html">Kontakt</a>
+    </div>
+    <a class="btn-dil" href="Login.html">Dil</a>
+  </nav>
+
+  <div class="header">
+    <h1>Kafshët në dispozicion</h1>
+    <p>Zgjidh shokun tënd dhe jepi një shtëpi të re.</p>
+  </div>
+
+</body>
+</html>
