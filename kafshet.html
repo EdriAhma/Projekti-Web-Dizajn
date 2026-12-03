@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kafshët</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #e8f3ec;
+      color: #2b2d42;
+    }
+
+    nav {
+      background: #7cb28f;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 40px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .logo { font-size: 24px; font-weight: bold; }
+    .menu a { margin: 0 12px; }
+    .menu a:hover, .active { border-bottom: 2px solid white; }
+
+    .header {
+      text-align: center;
+      padding: 40px 20px 10px;
+    }
+
+    .kafshet {
+      display: flex;
+      flex-wrap: wrap;
+	   object-position: center;
+      justify-content: center;
+      gap: 25px;
+      padding: 30px 20px 60px;
+    }
+
+    .kafsha {
+      background: white;
+      width: 300px;
+	 object-position: center;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .kafsha img {
+      width: 100%;
+      height: 220px;
+	  object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+
+    .kafsha-info { padding: 16px; }
+    .kafsha-info h3 { margin: 0 0 6px; }
+    .kafsha-info p { margin: 0 0 12px; color: #666; }
+
+    .kafsha-info a {
+      background: #7cb28f;
+      color: white;
+      text-decoration: none;
+      padding: 8px 18px;
+      border-radius: 6px;
+      display: inline-block;
+    }
+
+    .kafsha-info a:hover { background: #5f9a75; }
+
+    footer {
+      background: #7cb28f;
+      color: white;
+      text-align: center;
+      padding: 18px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a class="logo" href="home.html">Adopto një shok</a>
+    <div class="menu">
+      <a href="home.html">Ballina</a>
+      <a href="kafshet.html" class="active">Kafshët</a>
+      <a href="shto-kafshe.html">Shto kafshë</a>
+      <a href="kontakt.html">Kontakt</a>
+    </div>
+    <a href="Login.html">Dil</a>
+  </nav>
+
+  <div class="header">
+    <h1>Kafshët në dispozicion</h1>
+    <p>Zgjidh shokun tënd dhe jepi një shtëpi të re.</p>
+  </div>
+
+  <div class="kafshet">
+
+    <div class="kafsha">
+      <img src="qan.png" alt="Reksi">
+      <div class="kafsha-info">
+        <h3>Reksi</h3>
+        <p>Qen • 2 vjeç • Prishtinë</p>
+<a href="detaje.html?id=Reksi">Detaje</a>
+      </div>
+    </div>
+
+    <div class="kafsha">
+      <img src="leper.png" alt="Rori">
+      <div class="kafsha-info">
+        <h3>Rori</h3>
+        <p>Lepur • 1 vjeç • Gjakovë</p>
+ <a href="detaje.html?id=Rori">Detaje</a>
+      </div>
+    </div>
+
+    <div class="kafsha">
+      <img src="mac.png" alt="Roki">
+      <div class="kafsha-info">
+        <h3>Roki</h3>
+        <p>Mace • 3 vjeç • Pejë</p>
+ <a href="detaje.html?id=Roki">Detaje</a>
+      </div>
+    </div>
+
+    <div class="kafsha">
+      <img src="qenii.png" alt="Luna">
+      <div class="kafsha-info">
+        <h3>Luna</h3>
+        <p>Qen • 2 vjeç • Prizren</p>
+  <a href="detaje.html?id=Luna">Detaje</a>
+      </div>
+    </div>
+
+    <div class="kafsha">
+      <img src="qeniiii.png" alt="Bobi">
+      <div class="kafsha-info">
+        <h3>Bobi</h3>
+        <p>Qen • 4 vjeç • Gjilan</p>
+   <a href="detaje.html?id=Bobi">Detaje</a>
+      </div>
+    </div>
+
+    <div class="kafsha">
+      <img src="macaa.png" alt="Mimi">
+      <div class="kafsha-info">
+        <h3>Mimi</h3>
+        <p>Mace • 6 muajsh • Ferizaj</p>
+<a href="detaje.html?id=Mimi">Detaje</a>
+      </div>
+    </div>
+
+    <div class="kafsha">
+      <img src="leepuri.png" alt="Maxi">
+      <div class="kafsha-info">
+        <h3>Maxi</h3>
+        <p>Lepur • 1 vjeç • Mitrovicë</p>
+<a href="detaje.html?id=Maxi">Detaje</a>
+      </div>
+    </div>
+
+    <div class="kafsha">
+      <img src="kafsha8.png" alt="Tigri">
+      <div class="kafsha-info">
+        <h3>Ruro</h3>
+        <p>Mace • 3 vjeç • Gjakovë</p>
+<a href="detaje.html?id=Ruro">Detaje</a>
+      </div>
+    </div>
+
+    <div class="kafsha">
+      <img src="kafsha9.jpg" alt="Bela">
+      <div class="kafsha-info">
+        <h3>Bela</h3>
+        <p>Qen • 5 vjeç • Prishtinë</p>
+   
+   <a href="detaje.html?id=Bela">Detaje</a>
+      </div>
+    </div>
+
+  </div>
+
+
+  </footer>
+
+</body>
