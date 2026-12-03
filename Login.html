@@ -7,13 +7,14 @@ body {
 font-family:Arial;
 background:#F2F7F4;
 background-image: url("kafshet.jpg");
+background-size: cover;
+background-attachment: fixed;
 text-align:center;
 margin:0;
 }
 form{
 background:#FFFFFF;
 width:300px;
-
 margin:100px auto;
 padding: 25px;
 box-shadow:0 8px 25px rgba(0,0,0,0.25);
@@ -30,41 +31,29 @@ border: 1px solid #ccc;
 }
 input:focus{
 outline:none;
-border-color:#4A7C59;
+border-color:#7DB38E;
 }
 button {
 width:95%;
 padding:10px;
 margin-top: 10px;
-background:#4A7C59;
+background:#7DB38E;
 color: white;
 border: none;
 border-radius: 6px;
 cursor: pointer;
-}button:hover {
-background:#365E42;
+}
+button:hover {
+background:#639E77;
 }
 </style>
 </head>
 <body>
-<form>
+<form action="home.html">
 <h2>Login</h2>
-<input type="email" placeholder="Email">
-<input type="password"
-placeholder="Fjalekalimi">
+<input type="email" placeholder="Email" required>
+<input type="password" placeholder="Fjalekalimi" required>
 <button type="submit">Hyr</button>
 </form>
-<script>
-const passwordInput = document.getElementById("password");
-const toggleBtn = document.getElementById("toggleBtn");
-toggleBtn.addEventListener("click", function () {
-if(passwordInput.type==="password") {
-passwordInput.type="text";
-toggleBtn.textContent="Hide";
-}
-else {
-passwordInput.type="password";
-toggleBtn=text.Content="Show";
-</script>	
 </body>
 </html>
