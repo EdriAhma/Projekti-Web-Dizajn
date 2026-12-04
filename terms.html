@@ -1,0 +1,235 @@
+
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <title>Kushtet dhe Termet</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial;
+            background: #F2F7F4;
+            margin: 0;
+            color: #2D3142;
+        }
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 30px;
+            background-image: url("kafshet.jpg");
+            background-size: cover;
+            background-position: center;
+            position: sticky;
+            top: 0;
+        }
+
+        .navbar .logo {
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .navbar ul {
+            display: flex;
+            gap: 24px;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        .navbar ul a:hover {
+            text-decoration: underline;
+        }
+
+        .navbar .logout {
+            padding: 8px 14px;
+            border: 1px solid white;
+            border-radius: 6px;
+        }
+
+        .navbar .logout:hover {
+            background: #639E77;
+        }
+
+        .faqja-titulli {
+            text-align: center;
+            padding: 45px 20px 25px;
+        }
+
+        .faqja-titulli h1 {
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+
+        .faqja-titulli p {
+            color: #555;
+            font-size: 16px;
+        }
+
+        .kushtet-container {
+            max-width: 900px;
+            margin: 20px auto 50px;
+            padding: 35px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        .kushtet-container h2 {
+            color: #4A7C59;
+            font-size: 20px;
+            margin-top: 28px;
+            margin-bottom: 10px;
+        }
+
+        .kushtet-container h2:first-child {
+            margin-top: 0;
+        }
+
+        .kushtet-container p, .kushtet-container li {
+            color: #555;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        .kushtet-container ul {
+            padding-left: 22px;
+        }
+
+        .data {
+            color: #777;
+            font-size: 13px;
+            margin-top: 25px;
+        }
+
+        .footer {
+            background: #7DB38E;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+
+        @media (max-width: 700px) {
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+                padding: 15px;
+            }
+
+            .navbar ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .kushtet-container {
+                margin: 15px;
+                padding: 22px;
+            }
+
+            .faqja-titulli h1 {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <a href="home.html" class="logo">🐾 Adopto një shok</a>
+
+        <nav>
+            <ul>
+                <li><a href="home.html">Ballina</a></li>
+                <li><a href="Kafsha.html">Kafshët</a></li>
+                <li><a href="ShtoKafshet.html">Shto kafshë</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+
+        <a href="Login.html" class="logout">Dil</a>
+    </div>
+
+    <div class="faqja-titulli">
+        <h1>Kushtet dhe Termet</h1>
+        <p>Lexoni rregullat për përdorimin e platformës sonë.</p>
+    </div>
+
+    <main class="kushtet-container">
+
+        <h2>1. Qëllimi i platformës</h2>
+        <p>
+            Platforma "Adopto një shok" ka për qëllim të lidhë personat që dëshirojnë të adoptojnë kafshë me personat që kërkojnë një shtëpi të re për kafshët e tyre. Qëllimi ynë është të promovojmë adoptimin e përgjegjshëm dhe kujdesin ndaj kafshëve.
+        </p>
+
+        <h2>2. Regjistrimi dhe përdorimi</h2>
+        <p>
+            Gjatë regjistrimit, përdoruesit duhet të japin informacione të sakta dhe të përditësuara. Çdo përdorues është përgjegjës për aktivitetet që kryhen përmes llogarisë së tij.
+        </p>
+
+        <h2>3. Publikimi i kafshëve</h2>
+        <p>
+            Personat që publikojnë kafshë për adoptim duhet të sigurohen që informacionet e dhëna janë të vërteta dhe të plota.
+        </p>
+
+        <ul>
+            <li>Fotografitë duhet t'i përkasin kafshës që publikohet.</li>
+            <li>Duhet të jepen informacione të sakta për moshën dhe racën.</li>
+            <li>Duhet të përmenden problemet shëndetësore të njohura.</li>
+            <li>Nuk lejohet publikimi i njoftimeve të rreme.</li>
+            <li>Kafshët nuk duhet të publikohen për qëllime shitjeje.</li>
+        </ul>
+
+        <h2>4. Përgjegjësitë e personave që adoptojnë</h2>
+        <p>
+            Personat që dëshirojnë të adoptojnë një kafshë duhet të jenë të gatshëm të kujdesen për të dhe t'i sigurojnë ushqim, strehim, trajtim veterinar dhe një ambient të sigurt. Adoptimi duhet të jetë një vendim i menduar mirë dhe afatgjatë.
+        </p>
+
+        <h2>5. Mirësjellja dhe komunikimi</h2>
+        <p>
+            Të gjithë përdoruesit duhet të komunikojnë në mënyrë të respektueshme. Nuk lejohen kërcënimet, fyerjet, diskriminimi apo keqpërdorimi i informacioneve të përdoruesve të tjerë.
+        </p>
+
+        <h2>6. Siguria gjatë adoptimit</h2>
+        <p>
+            Përdoruesit duhet të tregojnë kujdes gjatë komunikimit dhe takimeve me persona të tjerë. Rekomandohet që takimet të organizohen në vende publike dhe të sigurta, si dhe të verifikohen informacionet për kafshën para përfundimit të adoptimit.
+        </p>
+
+        <h2>7. Përgjegjësia e platformës</h2>
+        <p>
+            Platforma shërben për të lehtësuar komunikimin mes personave që ofrojnë kafshë për adoptim dhe personave të interesuar. Përdoruesit janë përgjegjës për saktësinë e informacioneve që publikojnë dhe për marrëveshjet që bëjnë mes vete.
+        </p>
+
+        <h2>8. Ndryshimi i kushteve</h2>
+        <p>
+            Platforma mund t'i përditësojë këto kushte kur është e nevojshme. Përdoruesit duhet t'i kontrollojnë herë pas here për t'u informuar rreth ndryshimeve.
+        </p>
+
+        <h2>9. Kontakti</h2>
+        <p>
+            Nëse keni pyetje ose paqartësi rreth këtyre kushteve, mund të na kontaktoni përmes faqes <a href="kontakt.html">Kontakt</a>.
+        </p>
+        <p class="data">Përditësuar së fundmi: Dhjetor 2026</p>
+
+    </main>
+
+    <footer class="footer">
+        2026 Adopto një shok
+    </footer>
+
+</body>
+</html>
