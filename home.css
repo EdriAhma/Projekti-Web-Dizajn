@@ -1,0 +1,126 @@
+.body {
+font-family:Arial;
+background:#e8f3ec;
+margin:0;
+}
+.navbar {
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:14px 30px;
+background: #7cb28f;
+position:sticky;
+top:0;
+z-index:10;
+}
+.navbar .logo {
+color:white;
+font-size:20px;
+font-weight:bold;
+text-decoration:none;
+}
+.navbar ul {
+display:flex;
+gap:24px;
+margin:0;
+padding:0;
+list-style:none;
+}
+.navbar a {
+color:white;
+text-decoration:none;
+font-size:15px;
+}
+.navbar ul a:hover {
+text-decoration:underline;
+}
+.navbar .logout {
+padding:8px 14px;
+border:1px solid white;
+border-radius:6px;
+}
+.navbar .logout:hover {
+background:#639E77;
+}
+
+
+.banner {
+height:60vh;
+background:url("kafshet.jpg");
+background-size:cover;
+background-position:center 25%;
+}
+
+
+.hyrja {
+background:#e8f3ec;
+text-align:center;
+padding:45px 20px;
+}
+.hyrja h1 {
+font-size:34px;
+color:#2D3142;
+margin:0 0 12px;
+}
+.hyrja p {
+font-size:17px;
+color:#444;
+line-height:1.5;
+max-width:560px;
+margin:0 auto 24px;
+}
+.btn {
+display:inline-block;
+padding:12px 28px;
+background:#7DB38E;
+color:white;
+text-decoration:none;
+border-radius:6px;
+font-size:16px;
+}
+.btn:hover {
+background:#639E77;
+}
+
+
+.seksion {
+padding:50px 20px;
+text-align:center;
+}
+.seksion h2 {
+color:#2D3142;
+margin:0 0 30px;
+}
+.hapat {
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+}
+.hapi {
+width:260px;
+background:#FFFFFF;
+padding:25px;
+box-shadow:0 8px 25px rgba(0,0,0,0.12);
+}
+.hapi .ikona {
+font-size:38px;
+}
+.hapi h3 {
+color:#2D3142;
+margin:10px 0 8px;
+}
+.hapi p {
+color:#555;
+font-size:14px;
+line-height:1.5;
+margin:0;
+}
+
+.footer {
+background:#7DB38E;
+color:white;
+text-align:center;
+padding:20px;
+font-size:14px;
+}
