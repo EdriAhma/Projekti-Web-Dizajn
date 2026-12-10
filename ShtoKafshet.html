@@ -1,0 +1,363 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shto Kafshë</title>
+
+    <style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial;
+        background: #F2F7F4;
+        margin: 0;
+    }
+
+    .navbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 14px 30px;
+        background-image: url("kafshet.jpg");
+        background-size: cover;
+        background-position: center;
+        position: sticky;
+        top: 0;
+    }
+
+    .navbar .logo {
+        color: white;
+        font-size: 20px;
+        font-weight: bold;
+        text-decoration: none;
+    }
+
+    .navbar ul {
+        display: flex;
+        gap: 24px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    .navbar a {
+        color: white;
+        text-decoration: none;
+        font-size: 15px;
+    }
+
+    .navbar ul a:hover {
+        text-decoration: underline;
+    }
+
+    .navbar .logout {
+        padding: 8px 14px;
+        border: 1px solid white;
+        border-radius: 6px;
+    }
+
+    .navbar .logout:hover {
+        background: rgba(0,0,0,0.25);
+    }
+
+    .faqjaTitulli {
+        text-align: center;
+        padding: 45px 20px 25px;
+    }
+
+    .faqjaTitulli h1 {
+        color: #2D3142;
+        font-size: 32px;
+        margin: 0 0 12px;
+    }
+
+    .faqjaTitulli p {
+        color: #555;
+        font-size: 16px;
+        line-height: 1.6;
+        max-width: 600px;
+        margin: auto;
+    }
+
+    .shtoContainer {
+        display: flex;
+        justify-content: center;
+        padding: 25px 20px 55px;
+    }
+
+    .shtoForma {
+        width: 650px;
+        max-width: 100%;
+        background: white;
+        border-radius: 15px;
+        padding: 30px;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.10);
+    }
+
+    .shtoForma h2 {
+        color: #2D3142;
+        margin-top: 0;
+        margin-bottom: 22px;
+    }
+
+    .titulliPronarit {
+        margin-top: 30px;
+        padding-top: 20px;
+        border-top: 1px solid #ddd;
+    }
+
+    .formaGrupi {
+        margin-bottom: 18px;
+    }
+
+    .formaGrupi label {
+        display: block;
+        color: #365E42;
+        font-weight: bold;
+        margin-bottom: 8px;
+    }
+
+    .formaGrupi input,
+    .formaGrupi select,
+    .formaGrupi textarea {
+        width: 100%;
+        padding: 11px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-family: Arial;
+        font-size: 14px;
+    }
+
+    .formaGrupi textarea {
+        resize: vertical;
+    }
+
+    .formaGrupi input:focus,
+    .formaGrupi select:focus,
+    .formaGrupi textarea:focus {
+        outline: none;
+        border-color: #4A7C59;
+    }
+
+    .formaRresht {
+        display: flex;
+        gap: 20px;
+    }
+
+    .formaRresht .formaGrupi {
+        flex: 1;
+    }
+
+    .konfirmimi {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin: 20px 0;
+    }
+
+    .konfirmimi input {
+        width: 16px;
+        height: 16px;
+        accent-color: #4A7C59;
+    }
+
+    .konfirmimi label {
+        color: #365E42;
+        font-size: 14px;
+    }
+
+    .btn {
+        display: inline-block;
+        width: 100%;
+        padding: 12px;
+        background: #7DB38E;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    .btn:hover {
+        background: #639E77;
+    }
+
+    .footer {
+        background: #7DB38E;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+
+        .navbar {
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .navbar ul {
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .formaRresht {
+            flex-direction: column;
+            gap: 0;
+        }
+
+        .faqjaTitulli h1 {
+            font-size: 26px;
+        }
+    }
+
+    @media (max-width: 480px) {
+
+        .navbar {
+            padding: 15px;
+        }
+
+        .navbar ul {
+            gap: 12px;
+        }
+
+        .navbar ul a {
+            font-size: 13px;
+        }
+
+        .shtoForma {
+            padding: 20px;
+        }
+
+        .faqjaTitulli {
+            padding: 30px 15px 20px;
+        }
+    }
+
+    </style>
+</head>
+
+<body>
+
+ <div class="navbar">
+            <a href="home.html" class="logo">🐾 Adopto një shok</a>
+            <ul>
+                <li><a href="Ballina.html">Ballina</a></li>
+                <li><a href="Kafsha.html">Kafshët</a></li>
+                <li><a href="ShtoKafshet.html">Shto kafshë</a></li>
+                <li><a href="Kontakt.html">Kontakt</a></li>
+            </ul>
+            <a href="Login.html" class="logout">Llogaria</a>
+        </div>
+
+<main>
+
+    <section class="faqjaTitulli">
+        <h1>Gjej një shtëpi për shokun tënd</h1>
+        <p>Plotëso të dhënat e kafshës dhe ndihmoje të gjejë një familje të re që do ta dojë.</p>
+    </section>
+
+    <section class="shtoContainer">
+
+        <form class="shtoForma">
+
+            <h2>Të dhënat e kafshës</h2>
+
+            <div class="formaGrupi">
+                <label for="emriKafshes">Emri i kafshës:</label>
+                <input type="text" id="emriKafshes" name="emriKafshes" placeholder="Emri i kafshës" required>
+            </div>
+
+            <div class="formaGrupi">
+                <label for="lloji">Lloji i kafshës:</label>
+                <select id="lloji" name="lloji" required>
+                    <option value="" disabled selected>
+                        Zgjidhni llojin
+                    </option>
+                    <option value="qen">Qen</option>
+                    <option value="mace">Mace</option>
+                    <option value="lepur">Lepur</option>
+                    <option value="tjeter">Tjetër</option>
+                </select>
+            </div>
+
+            <div class="formaGrupi">
+                <label for="raca">Raca:</label>
+                <input type="text" id="raca" name="raca" placeholder="Shkruani racën">
+            </div>
+
+            <div class="formaRresht">
+
+                <div class="formaGrupi">
+                    <label for="mosha">Mosha:</label>
+                    <input type="number" id="mosha" name="mosha" placeholder="Mosha" required>
+                </div>
+
+                <div class="formaGrupi">
+                    <label for="gjinia">Gjinia:</label>
+                    <select id="gjinia" name="gjinia" required>
+                        <option value="" disabled selected>
+                            Zgjidhni
+                        </option>
+                        <option value="mashkull">M</option>
+                        <option value="femer">F</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="formaGrupi">
+                <label for="lokacioni">Lokacioni:</label>
+                <input type="text" id="lokacioni" name="lokacioni" placeholder="Qyteti ku ndodhet kafsha" required>
+            </div>
+
+            <div class="formaGrupi">
+                <label for="pershkrimi">Përshkrimi i kafshës:</label>
+                <textarea id="pershkrimi" name="pershkrimi" rows="5" placeholder="Shkruani disa informacione për kafshën..." required></textarea>
+            </div>
+
+            <div class="formaGrupi">
+                <label for="fotografia">Fotografia e kafshës:</label>
+                <input type="file" id="fotografia" name="fotografia" accept="image/*" required>
+            </div>
+
+            <h2 class="titulliPronarit">Të dhënat e pronarit</h2>
+
+            <div class="formaGrupi">
+                <label for="pronari">Emri i pronarit:</label>
+                <input type="text" id="pronari" name="pronari" placeholder="Emri dhe mbiemri" required>
+            </div>
+
+            <div class="formaGrupi">
+                <label for="telefoni">Numri i telefonit:</label>
+                <input type="tel" id="telefoni" name="telefoni" placeholder="+383 4X XXX XXX" required>
+            </div>
+
+            <div class="konfirmimi">
+                <input type="checkbox" id="vertetimi" name="vertetimi" required>
+                <label for="vertetimi">
+                    Konfirmoj se të dhënat e dhëna janë të sakta.
+                </label>
+            </div>
+
+            <button type="submit" class="btn">Publiko për adoptim</button>
+
+        </form>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+    2026 Adopto një shok
+</footer>
+
+</body>
+</html>
