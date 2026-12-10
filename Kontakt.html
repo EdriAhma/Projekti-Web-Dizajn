@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kontakt</title>
+    <link rel="stylesheet" href="kontakt.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <a href="home.html" class="logo">Adopto një shok</a>
+
+    <nav>
+        <ul>
+            <li><a href="Ballina.html">Ballina</a></li>
+            <li><a href="Kafsha.html">Kafshët</a></li>
+            <li><a href="ShtoKafshet.html">Shto kafshë</a></li>
+            <li><a href="Kontakt.html">Kontakt</a></li>
+        </ul>
+    </nav>
+
+    <a href="Login.html" class="logout">Dil</a>
+</header>
+
+<main>
+
+    <section class="faqja-titulli">
+        <h1>Na kontaktoni</h1>
+        <p>
+            Kemi kënaqësinë t'ju ndihmojmë. Na shkruani për çdo pyetje ose paqartësi rreth adoptimit.
+        </p>
+    </section>
+
+    <section class="kontakt-container">
+
+        <article class="kontakt-forma">
+            <h2>Dërgo një mesazh</h2>
+
+            <form>
+                <label for="emri">Emri dhe mbiemri:</label>
+                <input type="text" id="emri" name="emri"
+                       placeholder="Shkruani emrin tuaj" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email"
+                       placeholder="emri@example.com" required>
+
+                <label for="subjekti">Subjekti:</label>
+                <select id="subjekti" name="subjekti" required>
+                    <option value="" disabled selected>
+                        Zgjidhni subjektin
+                    </option>
+                    <option value="adoptim">Pyetje rreth adoptimit</option>
+                    <option value="probleme">Problem me platformën</option>
+                    <option value="bashkepunim">Bashkëpunim</option>
+                    <option value="tjeter">Tjetër</option>
+                </select>
+
+                <label for="mesazhi">Mesazhi:</label>
+                <textarea id="mesazhi" name="mesazhi"
+                          placeholder="Shkruani mesazhin tuaj..."
+                          rows="5" required></textarea>
+
+                <button type="submit" class="btn">
+                    Dërgo mesazhin
+                </button>
+            </form>
+        </article>
+
+        <aside class="kontakt-info">
+            <h2>Informacionet tona</h2>
+
+            <div class="info-item">
+                <div>
+                    <h3>Email</h3>
+                    <p>adopto.njeshok@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div>
+                    <h3>Telefoni</h3>
+                    <p>+383 XX XXX XXX</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div>
+                    <h3>Lokacioni</h3>
+                    <p>Prishtinë, Kosovë</p>
+                </div>
+            </div>
+
+            <p class="kontakt-mesazh">
+                Çdo kafshë meriton një shtëpi dhe çdo adoptim fillon me një hap të vogël.
+            </p>
+        </aside>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+    2026 Adopto një shok
+</footer>
+
+</body>
+</html>

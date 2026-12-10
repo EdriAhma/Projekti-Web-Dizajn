@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shto Kafshë</title>
+    <link rel="stylesheet" href="shtoKafshet.css">
+</head>
+
+<body>
+
+ <div class="navbar">
+            <a href="home.html" class="logo">🐾 Adopto një shok</a>
+            <ul>
+                <li><a href="Ballina.html">Ballina</a></li>
+                <li><a href="Kafsha.html">Kafshët</a></li>
+                <li><a href="ShtoKafshet.html">Shto kafshë</a></li>
+                <li><a href="Kontakt.html">Kontakt</a></li>
+            </ul>
+            <a href="Login.html" class="logout">Llogaria</a>
+        </div>
+
+<main>
+
+    <section class="faqjaTitulli">
+        <h1>Gjej një shtëpi për shokun tënd</h1>
+        <p>Plotëso të dhënat e kafshës dhe ndihmoje të gjejë një familje të re që do ta dojë.</p>
+    </section>
+
+    <section class="shtoContainer">
+
+        <form class="shtoForma">
+
+            <h2>Të dhënat e kafshës</h2>
+
+            <div class="formaGrupi">
+                <label for="emriKafshes">Emri i kafshës:</label>
+                <input type="text" id="emriKafshes" name="emriKafshes" placeholder="Emri i kafshës" required>
+            </div>
+
+            <div class="formaGrupi">
+                <label for="lloji">Lloji i kafshës:</label>
+                <select id="lloji" name="lloji" required>
+                    <option value="" disabled selected>
+                        Zgjidhni llojin
+                    </option>
+                    <option value="qen">Qen</option>
+                    <option value="mace">Mace</option>
+                    <option value="lepur">Lepur</option>
+                    <option value="tjeter">Tjetër</option>
+                </select>
+            </div>
+
+            <div class="formaGrupi">
+                <label for="raca">Raca:</label>
+                <input type="text" id="raca" name="raca" placeholder="Shkruani racën">
+            </div>
+
+            <div class="formaRresht">
+
+                <div class="formaGrupi">
+                    <label for="mosha">Mosha:</label>
+                    <input type="number" id="mosha" name="mosha" placeholder="Mosha" required>
+                </div>
+
+                <div class="formaGrupi">
+                    <label for="gjinia">Gjinia:</label>
+                    <select id="gjinia" name="gjinia" required>
+                        <option value="" disabled selected>
+                            Zgjidhni
+                        </option>
+                        <option value="mashkull">M</option>
+                        <option value="femer">F</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="formaGrupi">
+                <label for="lokacioni">Lokacioni:</label>
+                <input type="text" id="lokacioni" name="lokacioni" placeholder="Qyteti ku ndodhet kafsha" required>
+            </div>
+
+            <div class="formaGrupi">
+                <label for="pershkrimi">Përshkrimi i kafshës:</label>
+                <textarea id="pershkrimi" name="pershkrimi" rows="5" placeholder="Shkruani disa informacione për kafshën..." required></textarea>
+            </div>
+
+            <div class="formaGrupi">
+                <label for="fotografia">Fotografia e kafshës:</label>
+                <input type="file" id="fotografia" name="fotografia" accept="image/*" required>
+            </div>
+
+            <h2 class="titulliPronarit">Të dhënat e pronarit</h2>
+
+            <div class="formaGrupi">
+                <label for="pronari">Emri i pronarit:</label>
+                <input type="text" id="pronari" name="pronari" placeholder="Emri dhe mbiemri" required>
+            </div>
+
+            <div class="formaGrupi">
+                <label for="telefoni">Numri i telefonit:</label>
+                <input type="tel" id="telefoni" name="telefoni" placeholder="+383 4X XXX XXX" required>
+            </div>
+
+            <div class="konfirmimi">
+                <input type="checkbox" id="vertetimi" name="vertetimi" required>
+                <label for="vertetimi">
+                    Konfirmoj se të dhënat e dhëna janë të sakta.
+                </label>
+            </div>
+
+            <button type="submit" class="btn">Publiko për adoptim</button>
+
+        </form>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+    2026 Adopto një shok
+</footer>
+
+</body>
+</html>
