@@ -1,31 +1,123 @@
 <!DOCTYPE html>
 <html lang="sq">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ballina</title>
-<link rel="stylesheet" href="home.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ballina</title>
+  <link rel="stylesheet" href="home.css">
 </head>
 <body>
 
-<div class="navbar">
-<a href="home.html" class="logo">🐾 Adopto një shok</a>
-<ul>
-<li><a href="home.html">Ballina</a></li>
-<li><a href="kafshet.html">Kafshët</a></li>
-<li><a href="ShtoKafshet.html">Shto kafshë</a></li>
-<li><a href="Kontakt.html">Kontakt</a></li>
-</ul>
-<a href="Login.html" class="logout">Llogaria</a>
-</div>
+  <nav>
+    <a href="home.html" class="logo">Adopto një shok</a>
+    <div class="menu">
+      <a href="home.html" class="active">Ballina</a>
+      <a href="kafshet.html">Kafshët</a>
+      <a href="ShtoKafshet.html">Shto kafshë</a>
+      <a href="Kontakt.html">Kontakt</a>
+    </div>
+    <a href="Login.html" class="btn-dil">Llogaria</a>
+  </nav>
 
-<div class="banner"></div>
+  <div class="header">
+    <h1>Jepi një shtëpi një shoku të ri</h1>
+    <p>Qen dhe mace presin dikë që t'i dojë. Gjej shokun tënd dhe adopto sot.</p>
+    <a href="kafshet.html" class="btn-detaje">Shiko kafshët</a>
+  </div>
 
-<div class="hyrja">
-<h1>Jepi një shtëpi një shoku të ri</h1>
-<p>Qen dhe mace presin dikë që t'i dojë. Gjej shokun tënd dhe adopto sot.</p>
-<a href="kafshet.html" class="btn">Shiko kafshët</a>
-</div>
+  <div class="slider-container">
+    <button class="slider-btn" onclick="ndryshoSlide(-1)">❮</button>
+
+    <div class="slide aktiv">
+      <img src="qan.png" alt="Maks">
+      <div class="slide-teksti">
+        <h3>Maks — Qen (2 vjeç)</h3>
+        <p>Shumë i dashur, i qetë dhe i mësuar me fëmijë.</p>
+        <a href="kafshet.html" class="btn-detaje">Shiko detajet</a>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="mac.png" alt="Luna">
+      <div class="slide-teksti">
+        <h3>Luna — Mace (1 vjeçe)</h3>
+        <p>E pastër, lozonjare dhe shumë e shoqërueshme.</p>
+        <a href="kafshet.html" class="btn-detaje">Shiko detajet</a>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="qenii.png" alt="Reks">
+      <div class="slide-teksti">
+        <h3>Reks — Qen (3 vjeç)</h3>
+        <p>Besnik, energjik dhe i gatshëm për shëtitje çdo ditë.</p>
+        <a href="kafshet.html" class="btn-detaje">Shiko detajet</a>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="leper.png" alt="Bani">
+      <div class="slide-teksti">
+        <h3>Bani — Lepur (1 vjeç)</h3>
+        <p>I butë, i qetë dhe perfekt për ambiente shtëpie.</p>
+        <a href="kafshet.html" class="btn-detaje">Shiko detajet</a>
+      </div>
+    </div>
+
+    <button class="slider-btn" onclick="ndryshoSlide(1)">❯</button>
+  </div>
+
+  <div class="hapat">
+    <div class="karta">
+      <div class="karta-teksti">
+        <h3>1. Zgjidh kafshën</h3>
+        <p>Shfleto listën e kafshëve dhe gjej atë që i përshtatet stilit tënd të jetës.</p>
+      </div>
+    </div>
+    <div class="karta">
+      <div class="karta-teksti">
+        <h3>2. Plotëso kërkesën</h3>
+        <p>Dërgo të dhënat e tua dhe kontakto me ekipin tonë për detaje.</p>
+      </div>
+    </div>
+    <div class="karta">
+      <div class="karta-teksti">
+        <h3>3. Merr shokun në shtëpi</h3>
+        <p>Përfundo procedurën dhe fillo jetën e re së bashku.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-brenda">
+      <div class="footer-brand">
+        <h3>Adopto një shok</h3>
+        <p>Platformë për adoptimin e kafshëve dhe gjetjen e një shtëpie të sigurt për to.</p>
+      </div>
+      <div class="footer-linqet">
+        <a href="home.html">Ballina</a>
+        <a href="kafshet.html">Kafshët</a>
+        <a href="ShtoKafshet.html">Shto kafshë</a>
+        <a href="Kontakt.html">Kontakt</a>
+      </div>
+    </div>
+    <div class="footer-poshte">
+       2026 Adopto një shok. Të gjitha të drejtat e rezervuara.
+    </div>
+  </footer>
+
+  <script>
+    let indeksi = 0;
+    const slides = document.querySelectorAll(".slide");
+
+    function ndryshoSlide(drejtimi) {
+      slides[indeksi].classList.remove("aktiv");
+      indeksi = (indeksi + drejtimi + slides.length) % slides.length;
+      slides[indeksi].classList.add("aktiv");
+    }
+
+    setInterval(() => ndryshoSlide(1), 4000);
+  </script>
 
 </body>
 </html>
