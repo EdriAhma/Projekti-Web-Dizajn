@@ -7,75 +7,65 @@
         background: #F2F7F4;
         margin: 0;
     }
-html {
-  overflow-y: scroll !important;
+
+* {
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial;
+        background: #F2F7F4;
+        margin: 0;
+    }
+
+    .navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 30px;
+
+    background-image: url("kafshet.jpg");
+    background-size: cover;
+    background-position: center;
+
+    position: sticky;
+    top: 0;
 }
 
-body {
-  margin: 0 !important;
-}
+    .navbar .logo {
+        color: white;
+        font-size: 20px;
+        font-weight: bold;
+        text-decoration: none;
+    }
 
-nav {
-  box-sizing: border-box !important;
-  display: grid !important;
-  grid-template-columns: 220px 1fr 220px !important;
-  align-items: center !important;
-  width: 100% !important;
-  height: 78px !important;
-  margin: 0 !important;
-  padding: 0 30px !important;
-  font-family: Arial, sans-serif !important;
-  background-image: linear-gradient(rgba(0, 0, 0, 0.10), rgba(0, 0, 0, 0.10)), url('kafshet.jpg') !important;
-  background-size: cover !important;
-  background-position: center !important;
-  background-repeat: no-repeat !important;
-  position: sticky !important;
-  top: 0 !important;
-  z-index: 10 !important;
-}
+    .navbar ul {
+        display: flex;
+        gap: 24px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
 
-nav .logo {
-  justify-self: start !important;
-  color: white !important;
-  font-size: 20px !important;
-  font-weight: bold !important;
-  text-decoration: none !important;
-  white-space: nowrap !important;
-}
+    .navbar a {
+        color: white;
+        text-decoration: none;
+        font-size: 15px;
+    }
 
-nav .menu {
-  justify-self: center !important;
-  display: flex !important;
-  gap: 24px !important;
-}
+    .navbar ul a:hover {
+        text-decoration: underline;
+    }
 
-nav .menu a {
-  color: white !important;
-  text-decoration: none !important;
-  font-size: 15px !important;
-  font-weight: normal !important;
-}
+    .navbar .logout {
+        padding: 8px 14px;
+        border: 1px solid white;
+        border-radius: 6px;
+    }
 
-nav .menu a:hover,
-nav .menu a.active {
-  text-decoration: underline !important;
-}
-
-nav .btn-dil {
-  justify-self: end !important;
-  color: white !important;
-  text-decoration: none !important;
-  font-size: 15px !important;
-  padding: 8px 14px !important;
-  border: 1px solid white !important;
-  border-radius: 6px !important;
-  background: transparent !important;
-}
-
-nav .btn-dil:hover {
-  background: #639E77 !important;
-}
-    .faqjaTitulli {
+    .navbar .logout:hover {
+        background: #639E77;
+    }  .faqjaTitulli {
         text-align: center;
         padding: 45px 20px 25px;
     }
