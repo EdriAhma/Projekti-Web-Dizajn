@@ -1,14 +1,4 @@
-* {
-        box-sizing: border-box;
-    }
-
-    body {
-        font-family: Arial;
-        background: #F2F7F4;
-        margin: 0;
-    }
-
-* {
+  * {
         box-sizing: border-box;
     }
 
@@ -19,18 +9,16 @@
     }
 
     .navbar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 14px 30px;
-
-    background-image: url("kafshet.jpg");
-    background-size: cover;
-    background-position: center;
-
-    position: sticky;
-    top: 0;
-}
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 14px 30px;
+        background-image: url("kafshet.jpg");
+        background-size: cover;
+        background-position: center;
+        position: sticky;
+        top: 0;
+    }
 
     .navbar .logo {
         color: white;
@@ -64,8 +52,10 @@
     }
 
     .navbar .logout:hover {
-        background: #639E77;
-    }  .faqjaTitulli {
+        background: rgba(0,0,0,0.25);
+    }
+
+    .faqjaTitulli {
         text-align: center;
         padding: 45px 20px 25px;
     }
@@ -240,3 +230,4 @@
             padding: 30px 15px 20px;
         }
     }
+
