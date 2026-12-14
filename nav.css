@@ -1,0 +1,68 @@
+html {
+  overflow-y: scroll !important;
+}
+
+body {
+  margin: 0 !important;
+}
+
+nav {
+  box-sizing: border-box !important;
+  display: grid !important;
+  grid-template-columns: 220px 1fr 220px !important;
+  align-items: center !important;
+  width: 100% !important;
+  height: 78px !important;
+  margin: 0 !important;
+  padding: 0 30px !important;
+  font-family: Arial, sans-serif !important;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.10), rgba(0, 0, 0, 0.10)), url('kafshet.jpg') !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 10 !important;
+}
+
+nav .logo {
+  justify-self: start !important;
+  color: white !important;
+  font-size: 20px !important;
+  font-weight: bold !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+}
+
+nav .menu {
+  justify-self: center !important;
+  display: flex !important;
+  gap: 24px !important;
+}
+
+nav .menu a {
+  color: white !important;
+  text-decoration: none !important;
+  font-size: 15px !important;
+  font-weight: normal !important;
+}
+
+nav .menu a:hover,
+nav .menu a.active {
+  text-decoration: underline !important;
+}
+
+nav .btn-dil {
+  justify-self: end !important;
+  color: white !important;
+  text-decoration: none !important;
+  font-size: 15px !important;
+  padding: 8px 14px !important;
+  border: 1px solid white !important;
+  border-radius: 6px !important;
+  background: transparent !important;
+}
+
+nav .btn-dil:hover {
+  background: #639E77 !important;
+}
